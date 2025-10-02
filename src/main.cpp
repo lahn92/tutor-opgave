@@ -6,7 +6,7 @@
 Adafruit_ADXL345_Unified accel = Adafruit_ADXL345_Unified(12345);
 
 float setpointAngle = 0.0;
-const int SERVO_PIN = 5;      // GPIO connected to servo signal
+const int SERVO_PIN = 13;      // GPIO connected to servo signal
 const int LEDC_CHANNEL = 0;
 const int LEDC_FREQ = 50;     // 50 Hz for hobby servo
 const int LEDC_RES = 16;      // 16-bit resolution
@@ -30,6 +30,7 @@ void setup() {
   }
 
   accel.setRange(ADXL345_RANGE_2_G);
+  accel.setDataRate(ADXL345_DATARATE_100_HZ);
   Serial.println("ADXL345 ready!");
 
     // --- Initialize LEDC for servo ---
@@ -67,5 +68,5 @@ void loop() {
   Serial.print("  Servo angle: ");
   Serial.println(servoAngle);
 
-  delay(50);
+  delay(10);
 }

@@ -13,7 +13,7 @@ const int LEDC_RES = 16;      // 16-bit resolution
 
 // --- Convert angle (0-180°) to LEDC duty cycle ---
 uint32_t angleToDuty(float angle) {
-  float pulseMs = map(angle, 0, 180, 1000, 2000) / 1.0; // in µs
+  float pulseMs = map(angle, 0, 180, 500, 2500) / 1.0; // in µs
   return (uint32_t)((pulseMs / 20000.0) * 65535);
 }
 

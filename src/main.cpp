@@ -1,3 +1,9 @@
+//https://arduino.esp8266.com/stable/package_esp8266com_index.json
+//https://github.com/ambiot/amb1_arduino/raw/master/Arduino_package/package_realtek.com_ameba1_index.json
+//https://github.com/ambiot/ambd_arduino/raw/master/Arduino_package/package_realtek.com_amebad_index.json
+//https://raw.githubusercontent.com/mikaelpatel/Cosa/master/package_cosa_index.json
+//https://www.pjrc.com/teensy/package_teensy_index.json
+
 #include <Arduino.h>
 #include <Wire.h>
 #include <Adafruit_Sensor.h>
